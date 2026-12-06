@@ -138,8 +138,8 @@ Everything else lives in one of these, and each repo is still public on its own.
 
 <div align="center">
 
-`100% Creative Clarity` · [osintnet.uk](https://osintnet.uk) · [Bluesky](https://bsky.app/profile/indica.osintnet.uk) · [Donate to Ukraine's defense (UNITED24)](https://u24.gov.ua/donate/defense)
+<a href="https://app.base44.com/@indica"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/badges/base44-badges-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/badges/base44-badges-light.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/badges/base44-badges-dark.svg" alt="Base44 badges earned by Indica Independent Media: Maker tier, Maker DNA, AI Native, Automation Architect, Unstoppable, Spooky Builder" title="Base44 badges, links to the Base44 profile" width="720"></picture></a>
 
-<a href="https://app.base44.com/@indica"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/badges/base44-badges-panel.svg" alt="Base44 badges earned by Indica Independent Media: Maker tier, Maker DNA, AI Native, Automation Architect" title="Base44 badges, links to the Base44 profile" width="720"></a>
+<sub>Make a card like this from your own Base44 profile: <a href="https://github.com/indicaindependent/base44-github-badges">base44-github-badges</a></sub>
 
 </div>
