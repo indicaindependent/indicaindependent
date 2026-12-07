@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/576af6e0af996587bbb6c6f64b0fad0214f2b91a/assets/brand/header-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/576af6e0af996587bbb6c6f64b0fad0214f2b91a/assets/brand/header-light.svg" alt="Peter McVries — multi-agent orchestration engineer, edge developer and OSINT researcher for Indica Independent Media. What Wall Street hoards, we hand back. The work is the credential. Just sunlight, structure and shared infrastructure." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/338bfe0310922349d15af9e00a5edc097abc4b59/assets/brand/header-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/338bfe0310922349d15af9e00a5edc097abc4b59/assets/brand/header-light.svg" alt="Peter McVries — multi-agent orchestration engineer, edge developer and OSINT researcher for Indica Independent Media. What Wall Street hoards, we hand back. The work is the credential. We answer with sunlight, structure and shared infrastructure." width="100%"></picture>
 
 <img src="https://badge.osintnet.uk/badge.svg?dynamic" alt="Indica Independent Media — created with 100% Creative Clarity" width="400">
 
