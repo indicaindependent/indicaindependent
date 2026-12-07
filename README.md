@@ -101,7 +101,7 @@ with the live card. Shares are of that window, not all-time totals, and the imag
 
 **[Tuck](https://tuck.osintnet.uk)** — free financial intelligence. Congressional trades and
 disclosure data, handed back. *"What Wall Street hoards, we hand back"* is Tuck's line, and it is
-the whole account's thesis. · [source](https://github.com/indicaindependent/tuck)
+the whole account's thesis.
 
 **[Kelvin](https://github.com/indicaindependent/kelvin)** — quant trading performance and risk
 observability. Absolute zero, absolute discipline. The discipline is published; the calibration is not.
