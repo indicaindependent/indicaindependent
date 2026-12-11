@@ -1,8 +1,8 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/957ae22dcbb6dbdf26dd363cf1b411c9506b568e/assets/brand/header-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/957ae22dcbb6dbdf26dd363cf1b411c9506b568e/assets/brand/header-light.svg" alt="Peter McVries — multi-agent orchestration engineer, edge developer and OSINT researcher for Indica Independent Media. What Wall Street hoards, we hand back. We answer with sunlight, structure and shared infrastructure." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/957ae22dcbb6dbdf26dd363cf1b411c9506b568e/assets/brand/header-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/957ae22dcbb6dbdf26dd363cf1b411c9506b568e/assets/brand/header-light.svg" alt="Peter McVries, multi-agent orchestration engineer, edge developer and OSINT researcher for Indica Independent Media. What Wall Street hoards, we hand back. We answer with sunlight, structure and shared infrastructure." width="100%"></picture>
 
-<img src="https://badge.osintnet.uk/badge.svg?dynamic" alt="Indica Independent Media — created with 100% Creative Clarity" width="400">
+<img src="https://badge.osintnet.uk/badge.svg?dynamic" alt="Indica Independent Media: created with 100% Creative Clarity" width="400">
 
 *No VC. No boss. Just code and conviction.*
 
@@ -14,20 +14,11 @@
 
 > ### [**warheatmap.app**](https://warheatmap.app)
 >
-> **Live global conflict intelligence, free.** A world heatmap of conflict events, from Ukraine to
-> Gaza to Iran. Every event carries a date, a location, a named conflict, a severity tier and
-> **a cited source**. That last field is the whole point: this is a record of events, not a feed of
-> headlines.
+> **Live global conflict intelligence, free.** From Ukraine to Gaza to Iran, every event carries a date, a place,
+> a severity and **a cited source**. A record of events, not a feed of headlines.
 >
-> - **The map.** Heatmap and markers together, filterable by country, tag and severity. Every
->   filtered view is a link you can share.
-> - **One page per event.** Each event has its own permanent page with its source, so a single
->   strike can be cited, shared and checked.
-> - **Beyond the map.** A stats dashboard, a dedicated Ukraine intel tracker, and live market data
->   alongside the events.
->
-> Live since March 2026, and the most-used thing I have built.
-> **No login, no paywall, no ads, no tracking.**
+> One permanent page per event . shareable filtered views . a Ukraine intel tracker . live market data.
+> Live since March 2026, and the most-used thing I have built. **No login, no paywall, no ads, no tracking.**
 >
 > **[Open the map](https://warheatmap.app)**
 
@@ -37,35 +28,27 @@
 
 <a href="https://indicaindependent.github.io/warheatmap-live/"><img src="https://indicaindependent.github.io/warheatmap-live/live-map.svg" alt="The last 7 days of WarHeatMap events plotted on a world map and coloured by severity: critical, high, medium, low." width="100%"></a>
 
-These two images rebuild themselves about every 30 minutes from the public WarHeatMap feed. Click either one
-for the **[mini map](https://indicaindependent.github.io/warheatmap-live/)**: filter by severity and event type, open any event and its source. It reads the
-feed live in your browser, with no login and no tracking.
+Both images rebuild about every 30 minutes from the public feed. Tap either one for the
+**[mini map](https://indicaindependent.github.io/warheatmap-live/)**, which reads the feed live in your browser.
 
 ### What is on the map
 
 <a href="https://indicaindependent.github.io/warheatmap-live/"><img src="https://indicaindependent.github.io/warheatmap-live/live-mix.svg" alt="WarHeatMap live event mix: the newest 500 events in the public warheatmap.app feed, broken down by event type and severity, with counts of named conflicts and cited sources. Rebuilt with the live card." width="100%"></a>
 
-Event types, severity, named conflicts and cited sources for the newest 500 events on the map, rebuilt
-with the live card. Shares are of that window, not all-time totals, and the image prints its own dates.
+The newest 500 events by type, severity, conflict and source. The image prints its own dates.
 
-### How it is built
+<details>
+<summary><b>How it is built</b></summary>
 
-> **Every event is its own server-rendered page.** Each has a canonical URL, so a single event can be linked, shared and indexed on its own rather than living only inside a
-> JavaScript map. Query parameters are stripped to a whitelist so tracking junk cannot mint
-> duplicates.
->
-> **Dedicated theatre trackers.** A Ukraine intel tracker sits alongside the global map. An earlier
-> naval Strait Tracker is retired and kept in the repo's archive.
->
-> **Autonomous posting.** Significant events are published to Bluesky over AT Protocol without a
-> human in the loop.
->
-> **Built on Base44, fronted by Cloudflare.** The app and its events live on Base44. Cloudflare
-> fronts the domain and runs the side services, such as the Bluesky desks and share cards. That is
-> what makes a free, global, no-account map financially possible for one person to run.
->
-> **Deliberately open to machines.** `robots.txt` explicitly welcomes GPTBot, PerplexityBot,
-> ClaudeBot and every social crawler. The data is meant to be reachable, not fenced.
+- **Every event is its own server-rendered page**, with a canonical URL and query parameters whitelisted, so
+  one event can be linked, shared and indexed on its own.
+- **Theatre trackers:** a Ukraine intel tracker beside the global map.
+- **Autonomous posting:** significant events go to Bluesky over AT Protocol with no human in the loop.
+- **Built on Base44, fronted by Cloudflare.** That is what makes a free, global, no-account map possible for
+  one person to run.
+- **Open to machines:** `robots.txt` welcomes GPTBot, PerplexityBot, ClaudeBot and every social crawler.
+
+</details>
 
 `conflict data` · `OSINT` · `live map` · `verified events, not headlines` · `Base44` · `Cloudflare` · `AT Protocol` · `MIT`
 
@@ -73,66 +56,45 @@ with the live card. Shares are of that window, not all-time totals, and the imag
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/ka-tet-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/ka-tet-light.svg" alt="" width="22" height="22" align="top"></picture> Featured work
 
-> ### [**ka-tet**](https://github.com/indicaindependent/ka-tet) · multi-agent orchestration
-> **Six AI agents and one human in the loop, run as one multi-agent system.** Three of the seats
-> are **Multi-Agent Orchestrators (MAOs)**: each routes delegated work to one specialist at a time,
-> from its own cylinder of 24 or 27 chambers, and refuses to fire a chamber whose brief has gone
-> stale. The other three are specialist agents for quantitative analysis, provenance and
-> publication, and conflict analysis. It is the architecture the rest of this account is built on:
-> a team with a shared purpose, not a prompt chain.
+> ### [**ka-tet**](https://github.com/indicaindependent/ka-tet) . multi-agent orchestration
+> **Six AI agents and one human in the loop, run as one system.** Three seats are Multi-Agent Orchestrators:
+> each routes work to one specialist at a time and refuses to fire a chamber whose brief has gone stale. Three
+> are specialists, for quantitative analysis, provenance and publication, and conflict analysis.
 >
-> - **Human in the loop.** The Master can step in at any seat, at any time, and one seat holds
->   delegated authority to decide for him when he is unreachable.
-> - **Signed agent-to-agent messaging.** Every message carries a shared gate and the sending
->   seat's own Ed25519 signature. Authenticated is not verified, so claims are still checked.
-> - **Fail closed.** The riskiest chambers refuse to act alone: seven of the Second Gunslinger's
->   hand the action to a person, and four high-risk chambers in the Balladeer fail closed.
-> - **One writer.** Six seats research, draft and check. Exactly one publishes.
+> - **Human in the loop** at any seat, at any time.
+> - **Signed messages:** a shared gate plus each seat's own Ed25519 signature.
+> - **Fail closed:** the riskiest chambers hand the action to a person.
+> - **One writer:** six seats research and check. Exactly one publishes.
 >
 > <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/charts/ka-tet-roster.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/charts/ka-tet-roster.svg" alt="The ka-tet roster: the human Master and six agent seats, with the Archivist the only one that publishes." width="100%"></picture>
 
-> ### [**AXIOM**](https://github.com/indicaindependent/axiom) · autonomous community security
-> Four independent workers that moderate a live community and publish the method they use, so an
-> owner can audit the reasoning instead of trusting a black box.
+> ### [**AXIOM**](https://github.com/indicaindependent/axiom) . autonomous community security
+> Four independent workers moderate a live community and publish their method, so an owner can audit the
+> reasoning instead of trusting a black box.
 
 ---
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/bolt-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/bolt-light.svg" alt="" width="22" height="22" align="top"></picture> Also running
 
-**[Tuck](https://tuck.osintnet.uk)** — free financial intelligence. Congressional trades and
-disclosure data, handed back. *"What Wall Street hoards, we hand back"* is Tuck's line, and it is
-the whole account's thesis.
+**[Tuck](https://tuck.osintnet.uk)**: free financial intelligence. *"What Wall Street hoards, we hand back."*
 
-**[Kelvin](https://github.com/indicaindependent/kelvin)** — quant trading performance and risk
-observability. Absolute zero, absolute discipline. The discipline is published; the calibration is not.
+**[Kelvin](https://github.com/indicaindependent/kelvin)**: quant trading performance and risk observability.
+The discipline is published; the calibration is not.
 
-**[VibeMaestro](https://vibemaestro.app)** — one conductor for a whole ecosystem of AI-native
-apps. Open source. · [source](https://github.com/indicaindependent/vibemaestro)
+**[VibeMaestro](https://vibemaestro.app)**: one conductor for an ecosystem of AI-native apps.
+[source](https://github.com/indicaindependent/vibemaestro)
 
 ---
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/shield-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/shield-light.svg" alt="" width="22" height="22" align="top"></picture> The two hubs
 
-Everything else lives in one of these, and each repo is still public on its own.
-
-> ### [**VPDLNY tools**](https://github.com/indicaindependent/vpdlny-tools)
-> The Vulnerable Defense League of NY mission: free tools for defending people who cannot buy
-> the software that would help them. Crisis routing, consumer safety, accessibility, and the
-> small business work. **The tooling is public even where the work is not.**
+> ### [**VCC**](https://github.com/indicaindependent/vcc) . releases
+> Our release group: real tools signed the way the old scene did, with a tag, a catalog number and an NFO.
+> VCC-001 vcc-x402 and VCC-002 Lanewire live here.
 
 > ### [**IIM hub**](https://github.com/indicaindependent/iim-hub)
-> Indica Independent Media: open intelligence, built in the open. The Bluesky and AT Protocol
-> estate, the OSINT worker patterns, the agent seats, and the research studies — indexed in
-> one place instead of scattered across this page.
-
----
-
-<div align="center">
-
-<a href="https://indicaindependent.github.io/nfo-forge/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/nfo-forge/main/docs/iim/iim-mini-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/indicaindependent/nfo-forge/main/docs/iim/iim-mini-light.png"><img src="https://raw.githubusercontent.com/indicaindependent/nfo-forge/main/docs/iim/iim-mini-dark.png" alt="A boxed release-file badge reading Indica Independent Media, 100% Creative Clarity, made with NFO Forge. Select it to open NFO Forge and design your own." width="420"></picture></a>
-<br><sub>Make your own release file with <a href="https://indicaindependent.github.io/nfo-forge/">NFO Forge</a> · <a href="https://github.com/indicaindependent/nfo-forge">source</a> · MIT</sub>
-
-</div>
+> Everything else, indexed in one place: the agent seats, security and infrastructure, the AT Protocol work
+> and the mission tools.
 
 ---
 
