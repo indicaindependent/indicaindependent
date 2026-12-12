@@ -101,13 +101,13 @@ The discipline is published; the calibration is not.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/stack-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/stack-light.svg" alt="" width="22" height="22" align="top"></picture> Releases
 
-<a href="https://github.com/indicaindependent/vcc/blob/main/BOARD.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/vcc/51d565104cf0170b69e17e43155ce66fc6a5b6e3/docs/assets/releases-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/vcc/51d565104cf0170b69e17e43155ce66fc6a5b6e3/docs/assets/releases-light.svg" alt="Release Board: VCC-001 vcc-x402, released v0.1.0 testnet on 2026-12-07; VCC-002 Lanewire, 0.3.2 test build on 2026-12-11" width="100%"></picture></a>
+<a href="https://github.com/indicaindependent/vcc/blob/main/BOARD.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/vcc/27c06fc9158618974f2d0a2a9f8d6b5482d3a0e9/docs/assets/releases-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/vcc/27c06fc9158618974f2d0a2a9f8d6b5482d3a0e9/docs/assets/releases-light.svg" alt="Release Board: VCC-001 vcc-x402, released v0.1.0 testnet on 2026-12-07; VCC-002 Lanewire, released 0.3.2 on 2026-12-12" width="100%"></picture></a>
 
 **VCC-001 . [vcc-x402](https://github.com/indicaindependent/vcc-x402)**: *Tip. Sign. Settle.* Pay-per-command
 micropayments for Discord. [v0.1.0 (testnet)](https://github.com/indicaindependent/vcc-x402/releases/tag/v0.1.0)
 
 **VCC-002 . [Lanewire](https://github.com/indicaindependent/vcc-lanewire)**: *Name it. Pair it. Hear it.* Two-way
-lanes for your Base44 Superagent. Test build 0.3.2; public release pending.
+lanes for your Base44 Superagent. [Release 0.3.2](https://github.com/indicaindependent/vcc-lanewire/releases/tag/v0.3.2) (Windows).
 
 <sub>Every VCC release, with dates and links: the <a href="https://github.com/indicaindependent/vcc/blob/main/BOARD.md">Release Board</a>.</sub>
 
