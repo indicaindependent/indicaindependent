@@ -93,8 +93,7 @@ The discipline is published; the calibration is not.
 > and the mission tools.
 
 > ### [**VCC hub**](https://github.com/indicaindependent/vcc) . releases
-> Vibe coding is the new release scene. Real tools, each with a tag, a catalog number and an NFO, plus the kit
-> to ship your own under your own brand.
+> Vibe coding is the new release scene. Real tools, each with a tag, a catalog number and an NFO.
 > Home of The VCC Standard and the Release Board.
 
 ---
