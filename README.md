@@ -119,6 +119,6 @@ badges on your GitHub profile. [Release 2.0.0](https://github.com/indicaindepend
 
 <a href="https://app.base44.com/@indica"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/badges/base44-badges-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/badges/base44-badges-light.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/badges/base44-badges-dark.svg" alt="Base44 badges earned by Indica Independent Media: Maker tier, Maker DNA, AI Native, Automation Architect, Unstoppable, Spooky Builder" title="Base44 badges, links to the Base44 profile" width="720"></picture></a>
 
-<sub>Make a card like this from your own Base44 profile: <a href="https://github.com/indicaindependent/base44-github-badges">base44-github-badges</a></sub>
+<sub>Make a card like this from your own Base44 profile: <a href="https://github.com/indicaindependent/vcc-base44-badges">VCC Badges</a> (VCC-003)</sub>
 
 </div>
