@@ -57,16 +57,16 @@ The newest 500 events by type, severity, conflict and source. The image prints i
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/ka-tet-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/ka-tet-light.svg" alt="" width="22" height="22" align="top"></picture> Featured work
 
 > ### [**ka-tet**](https://github.com/indicaindependent/ka-tet) . multi-agent orchestration
-> **Six AI agents and one human in the loop, run as one system.** Three seats are Multi-Agent Orchestrators:
+> **Seven AI agents and one human in the loop, run as one system.** Four seats are Multi-Agent Orchestrators:
 > each routes work to one specialist at a time and refuses to fire a chamber whose brief has gone stale. Three
 > are specialists, for quantitative analysis, provenance and publication, and conflict analysis.
 >
 > - **Human in the loop** at any seat, at any time.
 > - **Signed messages:** a shared gate plus each seat's own Ed25519 signature.
 > - **Fail closed:** the riskiest chambers hand the action to a person.
-> - **One writer:** six seats research and check. Exactly one publishes.
+> - **One writer:** seven seats research and check. Exactly one publishes.
 >
-> <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/charts/ka-tet-roster.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/charts/ka-tet-roster.svg" alt="The ka-tet roster: the human Master and six agent seats, with the Archivist the only one that publishes." width="100%"></picture>
+> <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/charts/ka-tet-roster.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/charts/ka-tet-roster.svg" alt="The ka-tet roster: the human Master and seven agent seats, with the Archivist the only one that publishes." width="100%"></picture>
 
 > ### [**AXIOM**](https://github.com/indicaindependent/axiom) . autonomous community security
 > Four independent workers moderate a live community and publish their method, so an owner can audit the
