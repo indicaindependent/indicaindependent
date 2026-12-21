@@ -100,8 +100,6 @@ The discipline is published; the calibration is not.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/stack-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/indicaindependent/main/assets/icons/stack-light.svg" alt="" width="22" height="22" align="top"></picture> Releases
 
-<a href="https://github.com/indicaindependent/vcc/blob/main/BOARD.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indicaindependent/vcc/26a36b789222c9e968041a16011b8b4c3462ad8b/docs/assets/releases-dark.svg"><img src="https://raw.githubusercontent.com/indicaindependent/vcc/26a36b789222c9e968041a16011b8b4c3462ad8b/docs/assets/releases-light.svg" alt="Release Board: VCC-001 vcc-x402, released v0.1.0 testnet on 2026-12-07; VCC-002 Lanewire, released 0.3.3 on 2026-12-12; VCC-003 VCC Badges, released 2.0.0 on 2026-12-14" width="100%"></picture></a>
-
 **VCC-001 . [vcc-x402](https://github.com/indicaindependent/vcc-x402)**: *Tip. Sign. Settle.* Pay-per-command
 micropayments for Discord. [v0.1.0 (testnet)](https://github.com/indicaindependent/vcc-x402/releases/tag/v0.1.0)
 
@@ -110,6 +108,8 @@ lanes for your Base44 Superagent. [Release 0.3.3](https://github.com/indicaindep
 
 **VCC-003 . [VCC Badges](https://github.com/indicaindependent/vcc-base44-badges)**: *Earn it. Show it.* Your Base44
 badges on your GitHub profile. [Release 2.0.0](https://github.com/indicaindependent/vcc-base44-badges/releases/tag/v2.0.0) (browser and Python).
+
+**VCC-004 . [Pin 0](https://github.com/indicaindependent/vcc-pin0)**: *Six chambers. One front door.* A private AI assistant on your own machine. [Release 1.0.0](https://github.com/indicaindependent/vcc-pin0/releases/tag/v1.0.0) (Linux, one GPU).
 
 <sub>Every VCC release, with dates and links: the <a href="https://github.com/indicaindependent/vcc/blob/main/BOARD.md">Release Board</a>.</sub>
 
