@@ -109,7 +109,7 @@ lanes for your Base44 Superagent. [Release 0.3.3](https://github.com/indicaindep
 **VCC-003 . [VCC Badges](https://github.com/indicaindependent/vcc-base44-badges)**: *Earn it. Show it.* Your Base44
 badges on your GitHub profile. [Release 2.0.0](https://github.com/indicaindependent/vcc-base44-badges/releases/tag/v2.0.0) (browser and Python).
 
-**VCC-004 . [Pin 0](https://github.com/indicaindependent/vcc-pin0)**: *Swap the six.* A private AI assistant on your own machine. [Release 1.1.2](https://github.com/indicaindependent/vcc-pin0/releases/tag/v1.1.2) (Linux, one GPU). Continues as [Pin 0 1.5.0](https://github.com/indicaindependent/pin0/releases/tag/v1.5.0).
+**VCC-004 . [Pin 0](https://github.com/indicaindependent/vcc-pin0)**: *Swap the six.* A private AI assistant on your own machine. [Release 1.1.2](https://github.com/indicaindependent/vcc-pin0/releases/tag/v1.1.2) (Linux, one GPU). Continues as [Pin 0 1.5.1](https://github.com/indicaindependent/pin0/releases/tag/v1.5.1).
 
 <sub>Every VCC release, with dates and links: the <a href="https://github.com/indicaindependent/vcc/blob/main/BOARD.md">Release Board</a>.</sub>
 
